@@ -1,21 +1,32 @@
 # 👋 Olá, eu sou Lucas Oliveira
 
-🎯 Analista de Dados em formação, com experiência em suporte, atendimento e análise de informações.
+🎯 Analista de Dados em formação, com experiência em suporte técnico, atendimento ao cliente e análise de informações.
 
-Tenho interesse em transformar dados em insights através de dashboards, relatórios e análises que apoiem a tomada de decisão.
+Tenho como objetivo transformar dados em insights através de dashboards, relatórios e análises que auxiliem na tomada de decisão.
+
+Atualmente desenvolvo projetos utilizando ferramentas de Business Intelligence, buscando evoluir minhas habilidades em análise de dados, modelagem e visualização de informações.
 
 ---
 
 ## 🚀 Tecnologias e ferramentas
 
-💻 **Dados e BI**
+💻 **Dados e Business Intelligence**
+
 - Power BI
 - DAX
 - Power Query
 - Excel
 - SQL
 
+📊 **Análise e Visualização de Dados**
+
+- Dashboards interativos
+- Indicadores de desempenho (KPIs)
+- Relatórios gerenciais
+- Tratamento e transformação de dados
+
 🛠️ **Outras ferramentas**
+
 - GitHub
 - Jira
 - Sistemas de atendimento e CRM
@@ -25,7 +36,14 @@ Tenho interesse em transformar dados em insights através de dashboards, relató
 ## 📊 Projetos em destaque
 
 ### 📈 Análise de Produtos Eletrônicos
-Dashboard desenvolvido em Power BI utilizando uma base fictícia de vendas, com análise de faturamento, produtos, categorias e indicadores.
+
+Dashboard desenvolvido em Power BI utilizando uma base fictícia de vendas de produtos eletrônicos, com tratamento de dados, modelagem e criação de indicadores para análise de desempenho.
+
+Principais análises:
+- Faturamento
+- Produtos mais vendidos
+- Categorias
+- Evolução das vendas
 
 🔗 [Acessar projeto](https://github.com/Oliveira93/Analise-Eletronicos-PowerBI)
 
@@ -36,7 +54,10 @@ Dashboard desenvolvido em Power BI utilizando uma base fictícia de vendas, com 
 - Análise de Dados
 - SQL para consultas e manipulação de dados
 - Modelagem de dados no Power BI
-- Boas práticas de visualização de informações
+- DAX e boas práticas de desenvolvimento de dashboards
+- Visualização de dados e storytelling
+
+---
 
 ## 📫 Contato
 
